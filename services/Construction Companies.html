@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Handmade for your home</title>
+<!-- Stylesheets -->
+<link href="assets/css/bootstrap.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+<!-- Responsive File -->
+<link href="assets/css/responsive.css" rel="stylesheet">
+<!-- Color File -->
+<link href="assets/css/color.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="shortcut icon" href="assets/images/Logooo.png" type="image/x-icon">
+<link rel="icon" href="assets/images/Logooo.png" type="image/x-icon">
+<form class="contact-form" action="submit.php" method="POST" onsubmit="return validateForm()">
+
+<!-- Responsive -->
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<!--[if lt IE 9]><script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.js"></script><![endif]-->
+<!--[if lt IE 9]><script src="js/respond.js"></script><![endif]-->
+</head>
+
+<body>
+<div class="page-wrapper">
+    <!-- Preloader -->
+    <div class="loader-wrap">
+        <div class="layer layer-one"><span class="overlay"></span></div>
+        <div class="layer layer-two"><span class="overlay"></span></div>        
+        <div class="layer layer-three"><span class="overlay"></span></div>        
+    </div>
+
+    <!-- Main Header -->
+    <!-- Main Header -->
+    <header class="main-header header-style-one">
+
+        <!-- Header Upper -->
+        <div class="header-upper" style="border-bottom: 2px solid #ddd; background: linear-gradient(to right, #f8f9fa, #e9e5f7); padding: 20px ;">
+            <div class="auto-container">
+                <div class="inner-container" style="display: flex; align-items: center; justify-content: space-between;">
+    
+                    <!-- Logo -->
+                    <div class="logo-box" style="padding: 5px;">
+                        <div class="logo">
+                            <a href="index.html">
+                                <img src="../assets/images/WEBSITE LOGO.png" alt="Credwit Logo">
+                            </a>
+                        </div>
+                    </div>
+    
+                    <!-- Navigation -->
+                    <div class="nav-outer clearfix">
+                        <nav class="main-menu navbar-expand-md navbar-light">
+                            <div class="collapse navbar-collapse show clearfix" id="navbarSupportedContent">
+                                <ul class="navigation clearfix" style="display: flex; justify-content: center; gap: 30px; margin: 0;">
+                                    <li><a href="../index.html" style="color: #10004F; font-weight: normal;">HOME</a></li>
+                                    <li class="dropdown">
+                                        <a href="../services/Homebuyers.html" class="dropbtn" style="color: #10004F; font-weight: normal;">SERVICES</a>
+                                    </li>
+                                    <li><a href="../contact.html" style="color: #10004F; font-weight: normal;">CONTACT US</a></li>
+                                </ul>
+                            </div>
+                        </nav>
+                    </div>
+                    
+                    <!-- Contact & CTA -->
+                    <div class="navbar-right-info" style="display: flex; align-items: center; gap: 20px;">
+                        <div class="phone-number" style="color: #3F6AE1; font-weight: bold;">
+                            <i class="fas fa-phone"></i> 
+                            <a href="tel:+918765432109" style="color: #3F6AE1; text-decoration: none; font-weight: normal;">+91 87654 32109</a>
+                        </div>
+                        <a href="../contact.html" class="cta-button">Get in Touch</a>
+                    </div>
+    
+                </div>
+            </div>
+        </div>
+        <!-- End Header Upper -->
+    
+    </header>
+    
+    <!-- CTA Button Styling -->
+    <style>
+        .cta-button {
+            background: linear-gradient(to right, #3F6AE1, #A126E3);
+            color: white;
+            padding: 12px 18px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            transition: all 0.3s ease-in-out;
+            display: inline-block;
+        }
+    
+        .cta-button:hover {
+            background: linear-gradient(to right, #A126E3, #3F6AE1);
+            transform: scale(1.05);
+        }
+    
+        .logo-box {
+            display: flex;
+            align-items: center;
+            padding: 5px;
+        }
+    
+        .logo img {
+            max-width: 140px;
+            height: auto;
+            display: block;
+        }
+    
+        .navigation a {
+            font-size: 16px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+    
+        .navigation a:hover {
+            color: #3F6AE1;
+        }
+    
+        @media (max-width: 768px) {
+            .logo img {
+                max-width: 120px;
+            }
+            
+            .navbar-right-info {
+                flex-direction: column;
+                text-align: center;
+                gap: 10px;
+            }
+        }
+    </style>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Construction Companies Services</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&family=Lora:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* General Styles */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f5fc;
+            color: #2e1a47;
+        }
+
+        /* Widgets */
+        .widgets {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background: #4b1f60;
+            padding: 15px;
+            font-weight: bold;
+            color: white;
+        }
+
+        .widget {
+            background: white;
+            color: #4b1f60;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .widget:hover {
+            background: #6a268a;
+            color: white;
+            transform: scale(1.1);
+        }
+
+        /* Banner */
+        .banner {
+            background: url('../assets/images/construction.jpg') center/cover no-repeat;
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-size: 3rem;
+            font-weight: bold;
+            color: white;
+            text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+            animation: fadeIn 1s ease-in;
+        }
+
+        /* Description & Appointment */
+        .description {
+            display: flex;
+            justify-content: space-between;
+            padding: 50px;
+            align-items: center;
+            gap: 40px;
+            background: white;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            margin: 30px;
+        }
+
+        .desc-text {
+            flex: 1;
+            font-family: 'Lora', serif;
+            animation: slideInLeft 1s ease-in-out;
+        }
+
+        .desc-text h2 {
+            color: #4b1f60;
+            font-size: 2.2rem;
+            font-weight: 700;
+        }
+
+        .desc-text p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .appointment-box {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 10px;
+            width: 350px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            animation: slideInRight 1s ease-in-out;
+        }
+
+        .appointment-box input, .appointment-box textarea, .appointment-box button {
+            width: 100%;
+            margin: 10px 0;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .appointment-box button {
+            background-color: #4b1f60;
+            color: white;
+            cursor: pointer;
+            transition: background 0.3s;
+            font-size: 1rem;
+        }
+
+        .appointment-box button:hover {
+            background-color: #6a268a;
+        }
+
+        /* Services Grid (Updated to 2x2) */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            padding: 50px;
+            background: #f8f5fc;
+            animation: fadeIn 1s ease-in;
+        }
+
+        .grid-item {
+            background: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            animation: popUp 1s ease-in-out;
+        }
+
+        .grid-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .grid-item img {
+            width: 80%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        /* Newsletter */
+        .newsletter {
+            text-align: center;
+            padding: 40px;
+            background: #4b1f60;
+            color: white;
+        }
+
+        .newsletter input {
+            width: 50%;
+            padding: 12px;
+            margin-top: 10px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        .newsletter button {
+            background: white;
+            color: #4b1f60;
+            padding: 12px 20px;
+            border-radius: 5px;
+            border: none;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .newsletter button:hover {
+            background: #6a268a;
+            color: white;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideInLeft {
+            from { opacity: 0; transform: translateX(-30px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        @keyframes slideInRight {
+            from { opacity: 0; transform: translateX(30px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        @keyframes popUp {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        nav ul {
+    list-style: none; /* Remove default bullet points */
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline-block; /* Ensure items are in one line */
+    margin-right: 15px; /* Adjust spacing */
+}
+
+    </style>
+</head>
+<body>
+    <div class="widgets">
+        <div class="widget"><a href="Homebuyers.html">Homebuyers</a></div>
+        <div class="widget"><a href="Construction Companies.html">Construction Companies</a></div>
+        <div class="widget"><a href="Referral Partners.html">Referral Partners</a></div>
+    </div>
+    
+    <style>
+        .widgets {
+    display: flex;
+    gap: 15px; /* Adjust spacing */
+}
+
+.widget {
+    list-style: none; /* Ensure no bullets */
+}
+    </style>
+    <section class="banner">
+        <h1>Construction Companies</h1>
+    </section>
+    <!-- Description & Appointment -->
+    <section class="description">
+        <div class="desc-text">
+            <h2>Effortless Financing Solutions for Construction Companies</h2>
+            <p>Navigating the complexities of project approvals and financing can be challenging, but we make it effortless. Our streamlined process ensures quick approvals from top financial institutions, reducing delays and accelerating your projects. With a dedicated home loan support system, your clients get a seamless financing experience through a single point of contact. Partnering with us as a referral partner unlocks new business opportunities and mutual growth. Let us simplify your construction finance journey, allowing you to focus on building while we handle the financial intricacies.</p>
+        </div>
+        <div class="appointment-box">
+            <h2>Book an Appointment</h2>
+            <form id="appointmentForm">
+                <input type="text" id="fullName" placeholder="Full Name" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="text" id="phone" placeholder="Phone Number" required maxlength="10">
+                <textarea id="message" placeholder="Your Message" required></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+        
+        <script>
+        document.getElementById("appointmentForm").addEventListener("submit", function(event) {
+            event.preventDefault(); // Prevent form submission for validation
+        
+            let fullName = document.getElementById("fullName").value.trim();
+            let email = document.getElementById("email").value.trim();
+            let phone = document.getElementById("phone").value.trim();
+            let message = document.getElementById("message").value.trim();
+        
+            // Phone number validation (exactly 10 digits, starts with 6-9, numbers only)
+            let phonePattern = /^[6-9][0-9]{9}$/;
+            if (!phonePattern.test(phone)) {
+                alert("Please enter a valid 10-digit phone number starting with 6, 7, 8, or 9.");
+                return;
+            }
+        
+            // Email validation (basic format check)
+            let emailPattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+            if (!emailPattern.test(email)) {
+                alert("Please enter a valid email address.");
+                return;
+            }
+        
+            // Full name validation (only letters and spaces, at least 3 characters)
+            let namePattern = /^[A-Za-z\s]{3,}$/;
+            if (!namePattern.test(fullName)) {
+                alert("Full name should contain only letters and spaces, with at least 3 characters.");
+                return;
+            }
+        
+            // Message validation (at least 10 characters)
+            if (message.length < 10) {
+                alert("Message should be at least 10 characters long.");
+                return;
+            }
+        
+            alert("Appointment booked successfully!");
+            document.getElementById("appointmentForm").reset(); // Reset form after successful submission
+        });
+        </script>
+        
+        
+    </section>
+     <!-- Services Grid -->
+     <section class="services-grid">
+        <div class="grid-item">
+            <img src="../assets/images/cc1.jpeg" alt="Project Approvals">
+            <h3>Streamlined Project Approvals</h3>
+            <p>Secure approvals from leading financial institutions with ease.</p>
+        </div>
+        <div class="grid-item">
+            <img src="../assets/images/cc2.jpg" alt="Home Loan Support">
+            <h3>Dedicated Home Loan Support</h3>
+            <p>A single point of contact for all your clients' home loan needs.</p>
+        </div>
+        <div class="grid-item">
+            <img src="../assets/images/cc3.jpg" alt="Referral Partner">
+            <h3>Join as a Referral Partner</h3>
+            <p>Collaborate with us and unlock mutual growth opportunities.</p>
+        </div>
+        <div class="grid-item">
+            <img src="../assets/images/cc4.jpg" alt="Construction Finance">
+            <h3>Simplify Construction Finance</h3>
+            <p>Let us help you navigate and optimize your construction finance process effortlessly.</p>
+        </div>
+    </section>
+    
+
+   <!-- Newsletter Subscription -->
+<section class="newsletter">
+    <h2>Subscribe for Updates</h2>
+    <form id="newsletterForm">
+        <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+    </form>
+</section>
+
+<script>
+document.getElementById("newsletterForm").addEventListener("submit", function(event) {
+    event.preventDefault(); // Prevent default form submission
+
+    let email = document.getElementById("newsletterEmail").value.trim();
+
+    // Email validation (standard format check)
+    let emailPattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+    if (!emailPattern.test(email)) {
+        alert("Please enter a valid email address.");
+        return;
+    }
+
+    alert("Subscribed successfully!");
+    document.getElementById("newsletterForm").reset(); // Reset form after successful submission
+});
+</script>
+
+<!-- Main Footer -->
+<footer style="background:#EEECF8; color: #3F3272; padding: 20px 20px; text-align: center;">
+    <div style="max-width: 1200px; margin: auto; display: flex; flex-direction: column; align-items: center;">
+        
+        <!-- Flex Container for Main Sections -->
+        <div style="display: flex; justify-content: space-between; flex-wrap: wrap; align-items: flex-start; width: 100%; gap: 20px;">
+            
+            <!-- Website Logo & Description -->
+            <div style="flex: 1; min-width: 250px; text-align: left;">
+                <img src="../assets/images/WEBSITE LOGO.png" alt="Website Logo" style="max-width: 150px;">
+                <p style="margin-top: 10px; font-size: 14px; color: #3F3272;">
+                    CredWit is a home loan consultancy dedicated <br><br>to simplifying the loan process and helping <br><br>
+                    clients secure the best financing solutions.
+                </p>
+                
+                <!-- Social Media Links -->
+                <head>
+                    <!-- Include FontAwesome -->
+                    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+                </head>
+                <body>
+                    <div style="margin-top: 15px; display: flex; align-items: center;">
+                        <a href="#" style="color: #3F3272; margin-right: 12px; font-size: 18px;">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" style="color: #3F3272; margin-right: 12px; font-size: 18px;">
+                            <i class="fa-brands fa-x-twitter"></i> <!-- Correct icon for Twitter/X -->
+                        </a>
+                        <a href="#" style="color: #3F3272; margin-right: 12px; font-size: 18px;">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" style="color: #3F3272; font-size: 18px;">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </div>
+                </body>
+                       
+            </div>
+
+            <!-- OUR SERVICES Section -->
+            <div style="flex: 1; min-width: 250px; text-align: left;">
+                <h3 style="border-bottom: 2px solid #3F3272; display: inline-block; padding-bottom: 10px;font-size: 20px;font-weight: normal;">OUR SERVICES</h3>
+                <ul style="list-style: none; padding: 0; margin-top: 10px; color: #3F3272; font-size: 16px;">
+                    <li>Homebuyers</li>
+                    <li><br>Construction Companies<br></li>
+                    <li><br>Referral Partners<br></li>
+                </ul>
+            </div>
+
+            <!-- CONTACT US Section -->
+            <div style="flex: 1; min-width: 250px; text-align: left;">
+                <h3 style="border-bottom: 2px solid #3F3272; display: inline-block; padding: bottom 10px; font-size: 20px;font-weight: normal">CONTACT US</h3>
+                <p style="margin-top: 10px; color: #3F3272; font-size: 16px;">
+                    Phone: +91 87654 32109 <br>
+                    <br>Email: info@credwit.net<br>
+                </p>
+            </div>
+        </div>
+
+        <!-- Copyright at the Bottom -->
+        <div style="margin-top: 30px; width: 100%; text-align: center;">
+            <p style="font-size: 14px; color: #3F3272; margin-bottom: 0;">
+                CREDWIT - Home Loan Solutions © All Rights Reserved.
+            </p>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>

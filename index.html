@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Handmade for your home</title>
+<!-- Stylesheets -->
+<link href="assets/css/bootstrap.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+<!-- Responsive File -->
+<link href="assets/css/responsive.css" rel="stylesheet">
+<!-- Color File -->
+<link href="assets/css/color.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400&display=swap" rel="stylesheet">
+
+<link rel="shortcut icon" href="assets/images/Logooo.png" type="image/x-icon">
+<link rel="icon" href="assets/images/Logooo.png" type="image/x-icon">
+<form class="contact-form" action="submit.php" method="POST" onsubmit="return validateForm()">
+
+<!-- Responsive -->
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<!--[if lt IE 9]><script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.js"></script><![endif]-->
+<!--[if lt IE 9]><script src="js/respond.js"></script><![endif]-->
+</head>
+
+<body>
+<div class="page-wrapper">
+    <!-- Preloader -->
+    <div class="loader-wrap">
+        <div class="preloader"><div class="preloader-close">Preloader Close</div></div>
+        <div class="layer layer-one"><span class="overlay"></span></div>
+        <div class="layer layer-two"><span class="overlay"></span></div>        
+        <div class="layer layer-three"><span class="overlay"></span></div>        
+    </div>
+
+    <!-- Main Header -->
+    <!-- Main Header -->
+    <header class="main-header header-style-one">
+
+        <!-- Header Upper -->
+        <div class="header-upper" style="border-bottom: 2px solid #ddd; background: linear-gradient(to right, #f8f9fa, #e9e5f7); padding: 0.5px ;">
+            <div class="auto-container">
+                <div class="inner-container" style="display: flex; align-items: center; justify-content: space-between;">
+    
+                    <!-- Logo -->
+                    <div class="logo-box" style="padding: 5px;">
+                        <div class="logo">
+                            <a href="index.html">
+                                <img src="assets/images/WEBSITE LOGO.png" alt="Credwit Logo">
+                            </a>
+                        </div>
+                    </div>
+    
+                    <!-- Navigation -->
+                    <div class="nav-outer clearfix">
+                        <nav class="main-menu navbar-expand-md navbar-light">
+                            <div class="collapse navbar-collapse show clearfix" id="navbarSupportedContent">
+                                <ul class="navigation clearfix" style="display: flex; justify-content: center; gap: 30px; margin: 0;">
+                                    <li><a href="../index.html" style="color: #10004F; font-weight: normal;">HOME</a></li>
+                                    <li class="dropdown">
+                                        <a href="./services/Homebuyers.html" class="dropbtn" style="color: #10004F; font-weight: normal;">Services</a>
+                                        <ul class="dropdown-content">
+                                            <li><a href="./services/Homebuyers.html">Homebuyers</a></li>
+                                            <li><a href="./services/Construction Companies.html">Construction Companies</a></li>
+                                            <li><a href="./services/Referral Partners.html">Referral Partners</a></li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="../contact.html" style="color: #10004F; font-weight: normal;">CONTACT US</a></li>
+                                </ul>
+                            </div>
+                        </nav>
+                    </div>
+                    
+                    <!-- Contact & CTA -->
+                    <div class="navbar-right-info" style="display: flex; align-items: center; gap: 20px;">
+                        <div class="phone-number" style="color: #3F6AE1; font-weight: bold;">
+                            <i class="fas fa-phone"></i> 
+                            <a href="tel:+918765432109" style="color: #3F6AE1;">+91 87654 32109</a>
+                        </div>
+                        <a href="contact.html" class="cta-button">Get in Touch</a>
+                    </div>
+                    
+    
+                </div>
+            </div>
+        </div>
+        <!-- End Header Upper -->
+    
+    </header>
+    
+    <!-- CTA Button Styling -->
+    <style>
+        .cta-button {
+            background: linear-gradient(to right, #3F6AE1, #A126E3);
+            color: white;
+            padding: 12px 18px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            transition: all 0.3s ease-in-out;
+            display: inline-block;
+        }
+    
+        .cta-button:hover {
+            background: linear-gradient(to right, #A126E3, #3F6AE1);
+            transform: scale(1.05);
+        }
+    
+        .logo-box {
+            display: flex;
+            align-items: center;
+            padding: 5px;
+        }
+    
+        .logo img {
+            max-width: 140px;
+            height: auto;
+            display: block;
+        }
+    
+        .navigation a {
+            font-size: 16px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+    
+        .navigation a:hover {
+            color: #3F6AE1;
+        }
+    
+        @media (max-width: 768px) {
+            .logo img {
+                max-width: 120px;
+            }
+            
+            .navbar-right-info {
+                flex-direction: column;
+                text-align: center;
+                gap: 10px;
+            }
+        }
+    </style>
+    <!-- End Main Header -->
+
+    <!-- Banner Section -->
+    <section class="banner-section">
+        <div class="swiper-container banner-slider">
+            <div class="swiper-wrapper">
+                <!-- Slide Item 1 -->
+                <div class="swiper-slide" style="background-image: url('assets/images/banner1.jpg');">
+                    <div class="content-outer">
+                        <div class="content-box">
+                            <div class="inner">
+                                <h1>Home Loan?</h1>
+                                <h2>Call Us!</h2>
+                                <div class="link-box">
+                                    <a href="contact.html" class="theme-btn btn-style-two"><span>Get a Free Consultation</span></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    
+                <!-- Slide Item 2 -->
+                <div class="swiper-slide" style="background-image: url('assets/images/banner3.jpg');">
+                    <div class="content-outer">
+                        <div class="content-box">
+                            <div class="inner">
+                                <h1>Buying a house & Looking for a home loan?</h1>
+                                <h2>Welcome, you are at the right place.</h2>
+                                <div class="link-box">
+                                    <a href="index.html" class="theme-btn btn-style-two"><span>Check Your Loan Eligibility</span></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    
+                <!-- Slide Item 3 -->
+                <div class="swiper-slide" style="background-image: url('assets/images/banner4.jpg');">
+                    <div class="content-outer">
+                        <div class="content-box">
+                            <div class="inner">
+                                <h1>Already have a loan? Check if you can switch and benefit from a lower interest rate</h1>
+                                <h2>Ask us how?</h2>
+                                <div class="link-box">
+                                    <a href="index.html" class="theme-btn btn-style-two"><span>Compare Interest Rates Now</span></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <style>
+    /* General banner styling */
+    .banner-section {
+        position: relative;
+        width: 100%;
+        margin-bottom: 0;
+        padding-bottom: 0;
+    }
+    
+    /* Full-screen banner */
+    .swiper-slide {
+        position: relative;
+        width: 100%;
+        height: 100vh;
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+    
+    /* Text styling for better visibility */
+    h1, h2 {
+        color: #ffffff;
+        text-shadow: 3px 3px 12px rgba(0, 0, 0, 0.7);
+    }
+    
+    h1 {
+        font-size: 3rem;
+        font-weight: bold;
+    }
+    
+    h2 {
+        font-size: 1.8rem;
+        margin-top: 10px;
+    }
+    
+    /* Button Styling with Gradient from Logo */
+    .theme-btn {
+        background: linear-gradient(90deg, #3c4cd6, #6f35f0); /* Gradient from logo */
+        color: white;
+        padding: 12px 20px;
+        font-size: 1rem;
+        font-weight: bold;
+        border-radius: 5px;
+        transition: all 0.3s ease-in-out;
+        text-transform: uppercase;
+        border: none;
+    }
+    
+    /* Button hover effect */
+    .theme-btn:hover {
+        background: linear-gradient(90deg, #6f35f0, #3c4cd6);
+        transform: scale(1.05);
+    }
+    
+    /* Button click effect */
+    .theme-btn:active {
+        background: #26186b; /* Darker tone from logo for click effect */
+        transform: scale(0.98);
+    }
+    
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+        h1 {
+            font-size: 2.2rem;
+        }
+    
+        h2 {
+            font-size: 1.5rem;
+        }
+    
+        .theme-btn {
+            padding: 10px 16px;
+            font-size: 0.9rem;
+        }
+    }
+    </style>
+    
+    <!-- End Bnner Section -->
+    <style>
+        .stats-section {
+            padding: 100px 20px;
+            background: #24223F;
+            overflow: hidden;
+            color: white;
+            text-align: center;
+        }
+    
+        .stats-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+    
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 50px;
+        }
+    
+        .stat-card {
+    background: rgba(255, 255, 255, 0.15); /* Light glass effect */
+    backdrop-filter: blur(15px);
+    border-radius: 15px;
+    padding: 40px 30px;
+    text-align: center;
+    border: 1px solid rgba(63, 106, 225, 0.4);
+    position: relative;
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+    
+        .stat-card.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    
+        .stat-icon {
+            width: 80px;
+            height: 80px;
+            background: rgba(63, 106, 225, 0.1);
+            border-radius: 50%;
+            margin: 0 auto 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            color: #3F6AE1;
+            border: 2px solid #3F6AE1;
+            opacity: 0;
+            transform: translateY(-50px);
+        }
+    
+        .stat-card.show .stat-icon {
+            animation: bounceIn 1s ease-out forwards;
+        }
+    
+        .stat-icon:hover {
+            box-shadow: 0 0 15px rgba(63, 106, 225, 0.8);
+        }
+    
+        .stat-number {
+            font-size: 42px;
+            font-weight: 700;
+            color: #3F6AE1;
+            margin-bottom: 10px;
+            text-shadow: 0 0 10px rgba(63, 106, 225, 0.3);
+        }
+    
+        .stat-title {
+            color: #fff;
+            font-size: 22px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+    
+        .stat-desc {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 16px;
+            line-height: 1.6;
+        }
+    
+        /* Bounce In Animation */
+        @keyframes bounceIn {
+            0% {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+            50% {
+                transform: translateY(10px);
+                opacity: 0.8;
+            }
+            100% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+    
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .stat-card {
+                padding: 30px 20px;
+            }
+            
+            .stat-number {
+                font-size: 36px;
+            }
+        }
+    </style>
+    
+    <section class="stats-section">
+        <div class="stats-container">
+            <div class="stats-grid">
+                <!-- Stat 1 -->
+                <div class="stat-card">
+                    <div class="stat-icon">🏆</div>
+                    <div class="stat-number" data-target="81">0</div>
+                    <h3 class="stat-title">Years of Experience</h3>
+                    <p class="stat-desc">With over 81 years of collective team experience</p>
+                </div>
+    
+                <!-- Stat 2 -->
+                <div class="stat-card">
+                    <div class="stat-icon">👥</div>
+                    <div class="stat-number" data-target="5200">0</div>
+                    <h3 class="stat-title">Happy Clients</h3>
+                    <p class="stat-desc">We've helped thousands achieve home ownership</p>
+                </div>
+    
+                <!-- Stat 3 -->
+                <div class="stat-card">
+                    <div class="stat-icon">💰</div>
+                    <div class="stat-number" data-target="2200">0</div>
+                    <h3 class="stat-title">Crores Delivered</h3>
+                    <p class="stat-desc">Successfully processed home loans worth ₹2200+ crores</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <script>
+        let hasAnimated = false;
+    
+        function animateNumbers() {
+            if (hasAnimated) return;
+    
+            const statsNumbers = document.querySelectorAll(".stat-number");
+            statsNumbers.forEach(stat => {
+                let target = +stat.getAttribute("data-target");
+                let count = 0;
+                let step = target / 100;
+    
+                function updateCount() {
+                    if (count < target) {
+                        count += step;
+                        stat.innerText = Math.floor(count);
+                        setTimeout(updateCount, 25);
+                    } else {
+                        stat.innerText = target;
+                    }
+                }
+                updateCount();
+            });
+    
+            hasAnimated = true;
+        }
+    
+        function revealStats() {
+            const statCards = document.querySelectorAll(".stat-card");
+            let shouldAnimate = false;
+    
+            statCards.forEach(card => {
+                const rect = card.getBoundingClientRect();
+                if (rect.top < window.innerHeight * 0.8) {
+                    card.classList.add("show");
+                    shouldAnimate = true;
+                }
+            });
+    
+            if (shouldAnimate) {
+                animateNumbers();
+            }
+        }
+    
+        window.addEventListener("scroll", revealStats);
+        window.addEventListener("load", revealStats);
+    </script>
+    
+<!-- CTA Section -->
+<!-- CTA Section -->
+<div class="cta-container">
+    <div class="cta-box">
+        <h1>Who else can help you better?</h1>
+        <br>
+        <h2>If you're not convinced yet, talk to us.</h2>
+        <br>
+
+        <form class="contact-form" action="submit-form.php" method="POST" onsubmit="return validateForm()">
+            <input type="text" name="name" id="name" placeholder="Enter Name" required>
+            <input type="tel" name="phone" id="phone" placeholder="Enter Mobile No" required maxlength="10" oninput="validatePhone()">
+            <input type="email" name="email" id="email" placeholder="Enter Email" required oninput="validateEmail()">
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</div>
+
+<!-- JavaScript for Validation -->
+<script>
+    function validatePhone() {
+        let phoneInput = document.getElementById("phone");
+        let phone = phoneInput.value.replace(/\D/g, ""); // Remove non-numeric characters
+        phoneInput.value = phone.slice(0, 10);
+        let phoneRegex = /^[6-9]\d{9}$/;
+        phoneInput.style.borderColor = phoneRegex.test(phone) ? "#00ff00" : "red";
+    }
+
+    function validateEmail() {
+        let emailInput = document.getElementById("email");
+        let email = emailInput.value.trim();
+        let emailRegex = /^[a-zA-Z0-9._+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+        emailInput.style.borderColor = emailRegex.test(email) ? "#00ff00" : "red";
+    }
+
+    function validateForm() {
+        validatePhone();
+        validateEmail();
+        return document.getElementById("phone").style.borderColor === "#00ff00" &&
+               document.getElementById("email").style.borderColor === "#00ff00";
+    }
+</script>
+
+<!-- CSS -->
+<style>
+/* CTA Section */
+.cta-container {
+    background: #24223F;
+    padding: 50px 20px;
+    text-align: center;
+    color: white;
+}
+
+/* Form Box */
+.cta-box {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 12px;
+    background: rgba(18, 0, 77, 0.8);
+    backdrop-filter: blur(6px);
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Form Layout - Single Line */
+.contact-form {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-top: 20px;
+}
+
+/* Input Fields */
+.contact-form input {
+    flex: 1;
+    min-width: 220px;
+    max-width: 260px;
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    outline: none;
+    transition: 0.3s ease;
+    text-align: center;
+    border: 2px solid transparent;
+}
+
+/* Button */
+.contact-form button {
+    padding: 12px 18px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #5A4FCF, #8A00E0);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Animations */
+.contact-form input, 
+.contact-form button {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.5s ease-out forwards;
+}
+
+.contact-form input:nth-child(1) { animation-delay: 0.2s; }
+.contact-form input:nth-child(2) { animation-delay: 0.4s; }
+.contact-form input:nth-child(3) { animation-delay: 0.6s; }
+.contact-form button { animation-delay: 0.8s; }
+
+/* Fade-in Up Animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Hover Effects */
+.contact-form input:focus {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.contact-form button:hover {
+    background: linear-gradient(90deg, #8A00E0, #5A4FCF);
+    transform: scale(1.05);
+}
+</style>
+
+<div class="simple-box">
+    <h2>“We Keep It Simple”</h2>
+    <p>— Our process is <span class="highlight">smooth</span>, <span class="highlight">fast</span>, and <span class="highlight">hassle-free</span>. Get started today!</p>
+</div>
+
+<style>
+/* Background Styling */
+.simple-box {
+    color: #ffffff; 
+    text-align: center;
+    padding: 50px;
+    border-radius: 0;
+    box-shadow: 0px 5px 15px #24223F;
+    position: relative;
+    overflow: hidden;
+    font-family: "Georgia", serif; /* Classic quote font */
+}
+
+/* Dark Overlay for Readability */
+.simple-box::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #24223F; /* Dark Overlay */
+    z-index: 1;
+}
+
+/* Text Styling */
+.simple-box h2, .simple-box p {
+    position: relative;
+    z-index: 2;
+    font-style: italic;
+}
+
+.simple-box h2 {
+    font-size: 2.5rem; /* Larger for emphasis */
+    font-weight: bold;
+    text-transform: capitalize;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+
+.simple-box p {
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+.highlight {
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: #A18AFF; /* Light purple (adjust based on logo color) */
+}
+
+/* Hover Effect */
+.simple-box:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+</style>
+<!-- Swiper CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css">
+
+<!-- Testimonial Section -->
+<style>
+    /* Testimonial Section */
+    .testimonial-section {
+        background: #24223F;
+        padding: 60px 20px;
+        text-align: center;
+        color: #ffffff;
+    }
+    
+    /* Heading */
+    .testimonial-heading {
+        font-size: 28px;
+        font-weight: bold;
+        text-transform: uppercase;
+        margin-bottom: 30px;
+        color: #A18AFF; /* Golden accent */
+        letter-spacing: 1.5px;
+        text-shadow: 2px 2px 10px rgba(255, 255, 255, 0.2);
+    }
+    
+    /* Swiper Container */
+    .testimonial-slider {
+        max-width: 850px;
+        margin: 0 auto;
+        overflow: hidden;
+        position: relative;
+    }
+    
+    /* Testimonial Card */
+    .testimonial-item {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        color: #ffffff;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.3);
+        transform: scale(0.8);
+        opacity: 0;
+        transition: transform 0.6s ease, opacity 0.6s ease;
+    }
+    
+    /* Active slide effect */
+    .swiper-slide-active .testimonial-item {
+        transform: scale(1);
+        opacity: 1;
+    }
+    
+    /* Text */
+    .testimonial-text {
+        font-size: 20px;
+        font-style: italic;
+        margin-bottom: 15px;
+        line-height: 1.6;
+    }
+    
+    /* Author */
+    .testimonial-author {
+        font-weight: bold;
+        font-size: 18px;
+        color: #A18AFF; /* Golden accent */
+    }
+    
+    /* Hide Swiper Pagination */
+    .swiper-pagination {
+        display: none;
+    }
+    </style>
+    
+    <!-- Testimonial Section -->
+    <section class="testimonial-section">
+        <h2 class="testimonial-heading">WHEN OUR WORK SPEAKS</h2>
+        <div class="swiper testimonial-slider">
+            <div class="swiper-wrapper">
+                <!-- Testimonial 1 -->
+                <div class="swiper-slide">
+                    <div class="testimonial-item">
+                        <p class="testimonial-text">"Meals with my family are always extra special because of the beautiful plates I got from Custom & Nooke."</p>
+                        <p class="testimonial-author">- Sari Purdue</p>
+                    </div>
+                </div>
+    
+                <!-- Testimonial 2 -->
+                <div class="swiper-slide">
+                    <div class="testimonial-item">
+                        <p class="testimonial-text">"Very pleased with my new sofa--the quality is great, it's comfortable, and elevates the look of my home."</p>
+                        <p class="testimonial-author">- Musa Watson</p>
+                    </div>
+                </div>
+    
+                <!-- Testimonial 3 -->
+                <div class="swiper-slide">
+                    <div class="testimonial-item">
+                        <p class="testimonial-text">"I love how timeless my decor is. I just need to move things around to update the look of my space."</p>
+                        <p class="testimonial-author">- Freya Moore</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper(".testimonial-slider", {
+            loop: true,
+            autoplay: {
+                delay: 4000,
+                disableOnInteraction: false
+            },
+            effect: "slide", 
+            speed: 1000,
+        });
+    </script>
+    
+
+
+
+<!-- Main Footer -->
+<footer style="background:#EEECF8; color: #3F3272; padding: 30px 20px; text-align: center;">
+    <div style="max-width: 1200px; margin: auto; display: flex; flex-direction: column; align-items: center;">
+        
+        <!-- Flex Container for Main Sections -->
+        <div style="display: flex; justify-content: space-between; flex-wrap: wrap; align-items: flex-start; width: 100%; gap: 20px;">
+            
+            <!-- Website Logo & Description -->
+            <div style="flex: 1; min-width: 250px; text-align: left;">
+                <img src="./assets/images/WEBSITE LOGO.png" alt="Website Logo" style="max-width: 150px;">
+                <p style="margin-top: 10px; font-size: 14px; color: #3F3272;">
+                    CredWit is a home loan consultancy dedicated <br>to simplifying the loan process and helping <br>
+                    clients secure the best financing solutions.
+                </p>
+                
+                <!-- Social Media Links -->
+                <head>
+                    <!-- Include FontAwesome -->
+                    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+                </head>
+                <body>
+                    <div style="margin-top: 15px; display: flex; align-items: center;">
+                        <a href="#" style="color: #3F3272; margin-right: 12px; font-size: 18px;">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" style="color: #3F3272; margin-right: 12px; font-size: 18px;">
+                            <i class="fa-brands fa-x-twitter"></i> <!-- Correct icon for Twitter/X -->
+                        </a>
+                        <a href="#" style="color: #3F3272; margin-right: 12px; font-size: 18px;">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" style="color: #3F3272; font-size: 18px;">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </div>
+                </body>
+                
+            </div>
+
+            <!-- OUR SERVICES Section -->
+            <div style="flex: 1; min-width: 250px; text-align: left;">
+                <h3 style="border-bottom: 2px solid #3F3272; display: inline-block; padding-bottom: 10px;font-size: 20px;">OUR SERVICES</h3>
+                <ul style="list-style: none; padding: 0; margin-top: 10px; color: #3F3272; font-size: 16px;">
+                    <li>Homebuyers</li>
+                    <li>Construction Companies</li>
+                    <li>Referral Partners</li>
+                </ul>
+            </div>
+
+            <!-- CONTACT US Section -->
+            <div style="flex: 1; min-width: 250px; text-align: left;">
+                <h3 style="border-bottom: 2px solid #3F3272; display: inline-block; padding: bottom 10px; font-size: 20px;">CONTACT US</h3>
+                <p style="margin-top: 10px; color: #3F3272; font-size: 16px;">
+                    Phone: +91 87654 32109
+                    <br>Email: info@credwit.net<br>
+                </p>
+            </div>
+        </div>
+
+        <!-- Copyright at the Bottom -->
+        <div style="margin-top: 30px; width: 100%; text-align: center;">
+            <p style="font-size: 14px; color: #3F3272; margin-bottom: 0;">
+                CREDWIT - Home Loan Solutions © All Rights Reserved.
+            </p>
+        </div>
+
+    </div>
+
+</footer>
+</div>
+<!--End pagewrapper-->
+
+<!--Scroll to top-->
+<div class="scroll-to-top scroll-to-target" data-target="html"><span class="flaticon-right-arrow"></span></div>
+
+<script src="assets/js/jquery.js"></script>
+<script src="assets/js/popper.min.js"></script>
+<script src="assets/js/bootstrap.min.js"></script>
+<script src="assets/js/bootstrap-select.min.js"></script>
+<script src="assets/js/jquery.fancybox.js"></script>
+<script src="assets/js/isotope.js"></script>
+<script src="assets/js/owl.js"></script>
+<script src="assets/js/appear.js"></script>
+<script src="assets/js/wow.js"></script>
+<script src="assets/js/lazyload.js"></script>
+<script src="assets/js/scrollbar.js"></script>
+<script src="assets/js/TweenMax.min.js"></script>
+<script src="assets/js/swiper.min.js"></script>
+<script src="assets/js/script.js"></script>
+
+<!--Google Map APi Key-->
+<script src="http://maps.google.com/maps/api/js?key=AIzaSyCJRG4KqGVNvAPY4UcVDLcLNXMXk2ktNfY"></script>
+<script src="assets/js/gmaps.js"></script>
+<script src="assets/js/map-script.js"></script>
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+

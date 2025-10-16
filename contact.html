@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Credwit</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="assets/images/Logooo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+    <style>
+        /* General Styling */
+body {
+    font-family: 'Work Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #EFEDF9;
+    color: #3F6AE1;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h1, h2, h3 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Header Styling */
+.main-header {
+    background-color: #EFEDF9;
+    padding: 40px 0;
+    color: #3F6AE1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 50px;
+}
+
+.logo img {
+    height: 50px;
+}
+
+.main-menu ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+    justify-content: center;
+}
+
+.main-menu ul li {
+    position: relative;
+}
+
+.main-menu a {
+    color: #10004F;
+    font-weight: 500;
+    padding: 10px 15px;
+    transition: 0.3s;
+}
+
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: white;
+    border-radius: 5px;
+    top: 30px;
+    left: 0;
+    min-width: 150px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-content li {
+    display: block;
+}
+
+.dropdown-content a {
+    color: #003366;
+    display: block;
+    padding: 10px;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.navbar-right-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.phone-number {
+    font-weight: bold;
+}
+
+.phone-number a {
+    color: #3F6AE1;
+}
+
+.cta-button {
+    background: #3F6AE1;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.cta-button:hover {
+    background: #0056b3;
+}
+
+/* Contact Section */
+.hero {
+    background-color: #24223F;
+    text-align: center;
+    padding: 100px 0;
+    color: white;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+
+/* Contact Form Styling */
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+}
+.contact-box {
+    display: flex;
+    width: 80%;
+    background: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.contact-image {
+    flex: 1;
+    display: flex;
+}
+.contact-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the image fills the container while maintaining aspect ratio */
+}
+.contact-form {
+    flex: 1; /* Takes equal width as image */
+    padding: 30px;
+    width: 100%;
+}
+
+.contact-form h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #24223F;
+}
+
+.contact-form p {
+    font-size: 16px;
+    color: #666;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.contact-form textarea {
+    height: 100px;
+    resize: none;
+}
+
+.btn {
+    background: #24223F;
+    color: white;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+/* Captcha Styling */
+.captcha-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+#captcha-text {
+    font-weight: bold;
+    font-size: 18px;
+    color: #003366;
+    background: #f0f0f0;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+/* Address Section */
+/* Address Section */
+.address-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 50px;
+    background: #24223F;
+    color: white;
+    text-align: left;
+}
+
+.office {
+    flex: 1;
+    max-width: 450px;
+    min-width: 300px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.office h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.office p {
+    font-size: 16px;
+    margin: 5px 0;
+    line-height: 1.5;
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+    .address-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .office {
+        width: 90%;
+        text-align: center;
+    }
+}
+
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #002244;
+    color: white;
+    font-size: 14px;
+}
+.cta-button {
+            background: linear-gradient(to right, #3F6AE1, #A126E3);
+            color: white;
+            padding: 12px 18px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            transition: all 0.3s ease-in-out;
+            display: inline-block;
+        }
+    
+        .cta-button:hover {
+            background: linear-gradient(to right, #A126E3, #3F6AE1);
+            transform: scale(1.05);
+        }
+    
+        .logo-box {
+            display: flex;
+            align-items: center;
+            padding: 5px;
+        }
+    
+        .logo img {
+            max-width: 140px;
+            height: auto;
+            display: block;
+        }
+    
+        .navigation a {
+            font-size: 16px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+    
+        .navigation a:hover {
+            color: #3F6AE1;
+        }
+    
+        @media (max-width: 768px) {
+            .logo img {
+                max-width: 120px;
+            }
+            
+            .navbar-right-info {
+                flex-direction: column;
+                text-align: center;
+                gap: 10px;
+            }
+        }
+</style>
+
+<div class="header-upper" style="border-bottom: 2px solid #ddd; padding: 15px;">
+    <header class="main-header">
+        <div class="logo">
+            <a href="index.html"><img src="assets/images/WEBSITE LOGO.png" alt="Credwit Logo"></a>
+        </div>
+        <nav class="main-menu">
+            <ul>
+                <ul class="navigation clearfix" style="display: flex; justify-content: center; gap: 30px; margin: 0;">
+                    <li><a href="index.html" style="font-weight: normal;">HOME</a></li>
+                    <li class="dropdown">
+                        <a href="./services/Homebuyers.html" style="font-weight: normal;">SERVICES</a>
+                    </li>
+                    <li><a href="contact.html" class="active" style="font-weight: normal;">CONTACT US</a></li>
+                </ul>
+                </nav>
+                
+                <div class="navbar-right-info">
+                    <div class="phone-number">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+918765432109" style="color: #3F6AE1;">+91 87654 32109</a>
+                    </div>
+                    <a href="contact.html" class="cta-button">Get in Touch</a>
+                </div>
+                
+        </div>
+    </header>
+</div>
+<div class="hero">
+    <h1>Contact Us</h1>
+</div>
+
+
+<section class="contact-container">
+    <div class="contact-box">
+        <div class="contact-image">
+            <img src="./assets/images/cuuuuu.jpg" alt="Contact">
+        </div>
+        <div class="contact-form">
+            <h2>STAY CONNECTED</h2>
+            <h3>Get In Touch!</h3>
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Name" required>
+                <input type="email" id="email" placeholder="Email Address" required>
+                <input type="tel" id="phone" placeholder="Phone Number" required>
+                <textarea id="message" placeholder="Message" required></textarea>
+                <div class="captcha-box">
+                    <span id="captcha-text"></span>
+                    <input type="text" id="captcha-input" placeholder="Enter Captcha" required>
+                </div>
+                <button type="submit" class="btn">SEND MESSAGE</button>
+            </form>
+        </div>
+    </div>
+</section>
+<section class="address-container">
+    <div class="office">
+        <h3>📍 Mumbai Office</h3>
+        <p>12th Floor, Omega Tower, Bandra Kurla Complex,<br> Mumbai, Maharashtra 400051, India</p>
+        <p>📞 (+91) 98765 43210, (+91) 87654 32109</p>
+        <p>📧 inquiry.mumbai@credwit.net</p>
+    </div>
+    <div class="office">
+        <h3>📍 Bengaluru Office</h3>
+        <p>5th Floor, Tech Park Hub, Whitefield, Bengaluru,<br> Karnataka 560066, India</p>
+        <p>📞 (+91) 90909 10101, (+91) 91919 20202</p>
+        <p>📧 inquiry.bengaluru@credwit.net</p>
+    </div>
+    
+</section>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        document.getElementById("phone").addEventListener("input", function () {
+            this.value = this.value.replace(/[^0-9]/g, "");
+        });
+        function generateCaptcha() {
+            let captchaText = Math.random().toString(36).substring(2, 8).toUpperCase();
+            document.getElementById("captcha-text").textContent = captchaText;
+            return captchaText;
+        }
+        let captchaValue = generateCaptcha();
+        document.getElementById("contactForm").addEventListener("submit", function (event) {
+            event.preventDefault();
+            let enteredCaptcha = document.getElementById("captcha-input").value;
+            if (enteredCaptcha !== captchaValue) {
+                alert("Invalid Captcha. Please try again.");
+                generateCaptcha();
+                return;
+            }
+            alert("Message Sent Successfully!");
+            this.reset();
+            generateCaptcha();
+        });
+    });
+</script>
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const form = document.getElementById("contactForm");
+        const nameField = document.getElementById("name");
+        const emailField = document.getElementById("email");
+        const phoneField = document.getElementById("phone");
+        const messageField = document.getElementById("message");
+        const captchaInput = document.getElementById("captcha-input");
+        const captchaText = document.getElementById("captcha-text");
+
+        // Function to generate a random captcha
+        function generateCaptcha() {
+            let captchaValue = Math.random().toString(36).substring(2, 8).toUpperCase();
+            captchaText.textContent = captchaValue;
+            return captchaValue;
+        }
+
+        let captchaValue = generateCaptcha(); // Initialize captcha
+
+        // Restrict phone number input: Only numbers, 10 digits, and must start with 6-9
+        phoneField.addEventListener("input", function () {
+            this.value = this.value.replace(/[^0-9]/g, ""); // Allow only numbers
+            if (this.value.length > 10) {
+                this.value = this.value.slice(0, 10); // Restrict to 10 digits
+            }
+        });
+
+        // Form validation function
+        function validateForm() {
+            if (nameField.value.trim() === "") {
+                alert("Please enter your name.");
+                return false;
+            }
+            if (!/^[a-zA-Z\s]+$/.test(nameField.value)) {
+                alert("Name should only contain letters.");
+                return false;
+            }
+            if (emailField.value.trim() === "") {
+                alert("Please enter your email.");
+                return false;
+            }
+            if (!/^\S+@\S+\.\S+$/.test(emailField.value)) {
+                alert("Please enter a valid email address.");
+                return false;
+            }
+            if (phoneField.value.trim() === "") {
+                alert("Please enter your phone number.");
+                return false;
+            }
+            if (phoneField.value.length !== 10) {
+                alert("Phone number must be exactly 10 digits.");
+                return false;
+            }
+            if (!/^[6-9]\d{9}$/.test(phoneField.value)) {
+                alert("Phone number must start with 6, 7, 8, or 9.");
+                return false;
+            }
+            if (messageField.value.trim() === "") {
+                alert("Please enter your message.");
+                return false;
+            }
+            if (captchaInput.value.trim() === "") {
+                alert("Please enter the captcha.");
+                return false;
+            }
+            if (captchaInput.value !== captchaValue) {
+                alert("Invalid Captcha. Please try again.");
+                captchaValue = generateCaptcha(); // Reset captcha
+                return false;
+            }
+            return true;
+        }
+
+        // Form submission event
+        form.addEventListener("submit", function (event) {
+            event.preventDefault();
+            if (validateForm()) {
+                alert("Message Sent Successfully!");
+                form.reset();
+                captchaValue = generateCaptcha(); // Reset captcha after successful submission
+            }
+        });
+    });
+</script>
+
+
+
+<!-- Main Footer -->
+<footer style="background:#EEECF8; color: #3F3272; padding: 43px 20px; text-align: center;">
+    <div style="max-width: 1200px; margin: auto; display: flex; flex-direction: column; align-items: center;">
+        
+        <!-- Flex Container for Main Sections -->
+        <div style="display: flex; justify-content: space-between; flex-wrap: wrap; align-items: flex-start; width: 100%; gap: 20px;">
+            
+            <!-- Website Logo & Description -->
+            <div style="flex: 1; min-width: 250px; text-align: left;">
+                <img src="./assets/images/WEBSITE LOGO.png" alt="Website Logo" style="max-width: 150px;">
+                <p style="margin-top: 10px; font-size: 14px; color: #3F3272;">
+                    CredWit is a home loan consultancy dedicated <br>to simplifying the loan process and helping <br>
+                    clients secure the best financing solutions.
+                </p>
+                
+                <!-- Social Media Links -->
+                <head>
+                    <!-- Include FontAwesome -->
+                    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+                </head>
+                <body>
+                    <div style="margin-top: 15px; display: flex; align-items: center;">
+                        <a href="#" style="color: #3F3272; margin-right: 12px; font-size: 18px;">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" style="color: #3F3272; margin-right: 12px; font-size: 18px;">
+                            <i class="fa-brands fa-x-twitter"></i> <!-- Correct icon for Twitter/X -->
+                        </a>
+                        <a href="#" style="color: #3F3272; margin-right: 12px; font-size: 18px;">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" style="color: #3F3272; font-size: 18px;">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </div>
+                </body>
+                
+            </div>
+
+            <!-- OUR SERVICES Section -->
+            <div style="flex: 1; min-width: 250px; text-align: left;">
+                <h3 style="border-bottom: 2px solid #3F3272; display: inline-block; padding-bottom: 10px;font-size: 20px;font-weight: normal;">OUR SERVICES</h3>
+                <ul style="list-style: none; padding: 0; margin-top: 10px; color: #3F3272; font-size: 16px;">
+                    <li>Homebuyers</li>
+                    <li>Construction Companies</li>
+                    <li>Referral Partners</li>
+                </ul>
+            </div>
+
+            <!-- CONTACT US Section -->
+            <div style="flex: 1; min-width: 250px; text-align: left;">
+                <h3 style="border-bottom: 2px solid #3F3272; display: inline-block; padding: bottom 10px; font-size: 20px;font-weight: normal;">CONTACT US</h3>
+                <p style="margin-top: 10px; color: #3F3272; font-size: 16px;">
+                    Phone: +91 87654 32109
+                    <br>Email: info@credwit.net<br>
+                </p>
+            </div>
+        </div>
+
+        <!-- Copyright at the Bottom -->
+        <div style="margin-top: 30px; width: 100%; text-align: center;">
+            <p style="font-size: 14px; color: #3F3272; margin-bottom: 0;">
+                CREDWIT - Home Loan Solutions © All Rights Reserved.
+            </p>
+        </div>
+
+    </div>
+
+</footer>
+</div>
+<!--End pagewrapper-->
+
+<!--Scroll to top-->
+<div class="scroll-to-top scroll-to-target" data-target="html"><span class="flaticon-right-arrow"></span></div>
+
+<script src="assets/js/jquery.js"></script>
+<script src="assets/js/popper.min.js"></script>
+<script src="assets/js/bootstrap.min.js"></script>
+<script src="assets/js/bootstrap-select.min.js"></script>
+<script src="assets/js/jquery.fancybox.js"></script>
+<script src="assets/js/isotope.js"></script>
+<script src="assets/js/owl.js"></script>
+<script src="assets/js/appear.js"></script>
+<script src="assets/js/wow.js"></script>
+<script src="assets/js/lazyload.js"></script>
+<script src="assets/js/scrollbar.js"></script>
+<script src="assets/js/TweenMax.min.js"></script>
+<script src="assets/js/swiper.min.js"></script>
+<script src="assets/js/script.js"></script>
+
+<!--Google Map APi Key-->
+<script src="http://maps.google.com/maps/api/js?key=AIzaSyCJRG4KqGVNvAPY4UcVDLcLNXMXk2ktNfY"></script>
+<script src="assets/js/gmaps.js"></script>
+<script src="assets/js/map-script.js"></script>
+
+
+</body>
+</html>
